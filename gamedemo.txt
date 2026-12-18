@@ -1,0 +1,10 @@
+
+[9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9]
+Player 1's Qazan: 0
+Player 2's Qazan: 0
+[9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9]
+Player 1's Qazan: 0
+Player 2's Qazan: 0
+[9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9]
+Player 1's Qazan: 0
+Player 2's Qazan: 0
